@@ -1,0 +1,1 @@
+Reads a target path from a TOML config, strips leading UTF-8 BOM bytes from YAML files with zero external crates, and prints compact JSON.
