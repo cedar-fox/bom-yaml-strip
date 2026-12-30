@@ -9,3 +9,5 @@ fn main() {
     }
     println!("{{\"path\":\"{}\",\"stripped\":{}}}", target, stripped.is_some());
 }
+#[allow(dead_code)]
+fn is_flag(s: &str) -> bool { s.starts_with('-') }
